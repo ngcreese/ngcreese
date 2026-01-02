@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @ngcreese
 - 👀 I’m interested in digital logic design & mountain biking
-- 🌱 I’m currently learning Python & Xilinx Zync Architecture
+- 🌱 I’m currently learning Python & AMD Versal ACAP Architectures
 - 💞️ I’m looking to collaborate on logic design projects
 - 📫 How to reach me... ngcreese@gmail.com
 
